@@ -6462,6 +6462,56 @@
         }
       }
     },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
+          0.2
+        ],
+        "statNums": {
+          "FEROCITY": 0.25,
+          "CRIT_CHANCE": 0.05,
+          "CRIT_DAMAGE": 0.5,
+          "STRENGTH": 5.1
+        }
+      },
+      "100": {
+        "otherNums": [
+          20
+        ],
+        "statNums": {
+          "FEROCITY": 25.0,
+          "CRIT_CHANCE": 5.0,
+          "CRIT_DAMAGE": 50.0,
+          "STRENGTH": 15.0
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          0.2,
+          0.3
+        ],
+        "statNums": {
+          "FEROCITY": 0.25,
+          "CRIT_CHANCE": 0.05,
+          "CRIT_DAMAGE": 0.5,
+          "STRENGTH": 5.1
+        }
+      },
+      "100": {
+        "otherNums": [
+          20,
+          30
+        ],
+        "statNums": {
+          "FEROCITY": 25.0,
+          "CRIT_CHANCE": 5.0,
+          "CRIT_DAMAGE": 50.0,
+          "STRENGTH": 15.0
+        }
+      }
+    },
     "EPIC": {
       "1": {
         "otherNums": [
@@ -6507,56 +6557,6 @@
           30,
           55,
           100
-        ],
-        "statNums": {
-          "FEROCITY": 25.0,
-          "CRIT_CHANCE": 5.0,
-          "CRIT_DAMAGE": 50.0,
-          "STRENGTH": 15.0
-        }
-      }
-    },
-    "RARE": {
-      "1": {
-        "otherNums": [
-          0.2,
-          0.3
-        ],
-        "statNums": {
-          "FEROCITY": 0.25,
-          "CRIT_CHANCE": 0.05,
-          "CRIT_DAMAGE": 0.5,
-          "STRENGTH": 5.1
-        }
-      },
-      "100": {
-        "otherNums": [
-          20,
-          30
-        ],
-        "statNums": {
-          "FEROCITY": 25.0,
-          "CRIT_CHANCE": 5.0,
-          "CRIT_DAMAGE": 50.0,
-          "STRENGTH": 15.0
-        }
-      }
-    },
-    "UNCOMMON": {
-      "1": {
-        "otherNums": [
-          0.2
-        ],
-        "statNums": {
-          "FEROCITY": 0.25,
-          "CRIT_CHANCE": 0.05,
-          "CRIT_DAMAGE": 0.5,
-          "STRENGTH": 5.1
-        }
-      },
-      "100": {
-        "otherNums": [
-          20
         ],
         "statNums": {
           "FEROCITY": 25.0,
